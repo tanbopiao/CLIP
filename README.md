@@ -197,3 +197,13 @@ Note that the `C` value should be determined via a hyperparameter sweep using a 
 
 * [OpenCLIP](https://github.com/mlfoundations/open_clip): includes larger and independently trained CLIP models up to ViT-G/14
 * [Hugging Face implementation of CLIP](https://huggingface.co/docs/transformers/model_doc/clip): for easier integration with the HF ecosystem
+
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-11-29 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：openai/CLIP（未归档，低频维护，末次提交 2026-03）
+- 许可：MIT（归外，可按许可对外服务）
+- 保存定位：多模态图文对齐奠基之作的保存样本：对比学习双塔结构、零样本分类范式与提示工程实践，对多模态数据采集线有直接参考价值
